@@ -1,0 +1,19 @@
+[
+  [
+    {
+      "id": 1,
+      "titulo": "Ejemplo de tarea",
+      "descripcion": "Esta es una tarea almacenada en la API"
+    }
+  ],
+  {
+    "id": null,
+    "titulo": "Tarea 1",
+    "descripcion": "Probar API"
+  },
+  {
+    "id": 1,
+    "titulo": "Tarea 1",
+    "descripcion": "Probar API"
+  }
+]
